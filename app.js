@@ -4,7 +4,7 @@ import { ic } from "./icons.js";
 import { buildXlsx, colName } from "./xlsxw.js";
 
 /* ================= config ================= */
-export const VERSION = "1.3.91";
+export const VERSION = "1.3.92";
 const SUPABASE_URL = "https://jvgxldhshbyyuftjgfrw.supabase.co";
 const SUPABASE_KEY = "sb_publishable_yS3OzVszjySNzCaRAyWpQA_pmKoPZJT";
 const DOMAIN = "daralekram.app";
@@ -12,7 +12,7 @@ const ORG = "جمعية دار الإكرام للخدمات الاجتماعي�
 const ORG2 = "المشهرة برقم 1401 لسنة 2009";
 // Demo mode: fake data, no network. Only ever on this computer (localhost) with ?demo in the address.
 const DEMO = /^(localhost|127\.0\.0\.1)$/.test(location.hostname) && new URLSearchParams(location.search).has("demo");
-const CASE_TYPES = ["أيتام","مساعدات","مرضي","أيتام ومرضي","كفالات","موسمي","غير محدد"];
+const CASE_TYPES = ["أيتام","مساعدات","مرضي","أيتام ومرضي","كفالات","موسمي","مساعدات بنك الطعام","غير محدد"];
 const STATUSES = ["نشط","انتظار","موقوف","ملغي"];
 const MARITAL = ["أرملة","مطلقة","متزوجة","مهجورة","آنسة","أرمل","متزوج","مطلق"];
 const ROLE_AR = {manager:"مدير", worker:"موظف", helper:"عامل", viewer:"مشاهدة فقط", pending:"مستني تفعيل"};
